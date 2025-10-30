@@ -1,0 +1,4 @@
+# creating a list of numbers(intergers)
+# list function:append()
+l1= [11,12,12,13,14,15,16,17,18,20]          
+l1.append(19)
